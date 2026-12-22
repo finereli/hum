@@ -145,7 +145,7 @@ Panel {
     }
     if (!suIn) {
       if (!suno) return out
-      out.push({ kind: "action", id: "suno.importBrave", label: "Use my Suno sign-in from Brave", glyph: gMusic })
+      out.push({ kind: "action", id: "suno.importBrowser", label: "Use my Suno sign-in from my browser", glyph: gMusic })
       out.push({ kind: "action", id: "suno.login", label: suno.loggingIn ? "Finish signing in, in the Suno window" : "Sign in to Suno here", glyph: gMusic })
       return out
     }
